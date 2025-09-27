@@ -216,7 +216,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Nikhil**
 - GitHub: [@Nikhil2418](https://github.com/Nikhil2418)
-- LinkedIn: [Connect with me](https://linkedin.com/in/yourprofile)
+- LinkedIn: [Connect with me](https://linkedin.com/in/nikhil-kumar-80aaa41aa)
 
 ## 🙏 Acknowledgments
 
